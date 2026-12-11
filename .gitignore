@@ -1,0 +1,17 @@
+# Dependencies (reinstalled with npm install)
+node_modules/
+
+# WhatsApp login session — NEVER upload this, it gives access to the account
+auth/
+
+# Group data: bans, mutes, warnings, results
+data.json
+
+# Saved images (fixtures, results, triggers)
+media/
+
+# Logs and system files
+*.log
+npm-debug.log*
+.DS_Store
+bot-old.js
