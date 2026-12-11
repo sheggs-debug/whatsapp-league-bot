@@ -1,0 +1,15 @@
+{
+  "name": "whatsapp-mod-bot",
+  "version": "1.0.0",
+  "description": "WhatsApp group moderation bot: rules, reports, 24-hour probation, auto-kick",
+  "type": "module",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "7.0.0-rc14",
+    "pino": "^9.0.0",
+    "qrcode-terminal": "^0.12.0"
+  }
+}
